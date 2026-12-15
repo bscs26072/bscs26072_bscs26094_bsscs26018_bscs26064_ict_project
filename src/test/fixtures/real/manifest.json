@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2026-12-14T16:58:36.862Z",
+  "files": [
+    {
+      "kind": "air-quality",
+      "place": {
+        "id": "lahore",
+        "lat": 31.5204,
+        "lon": 74.3587
+      },
+      "file": "open-meteo-air-quality-lahore.json",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=31.5204&longitude=74.3587&hourly=pm2_5%2Cpm10%2Cnitrogen_dioxide%2Cozone%2Csulphur_dioxide%2Ccarbon_monoxide%2Cus_aqi%2Cus_aqi_pm2_5%2Cus_aqi_pm10%2Cus_aqi_nitrogen_dioxide%2Cus_aqi_ozone%2Cus_aqi_sulphur_dioxide%2Cus_aqi_carbon_monoxide&current=pm2_5%2Cpm10%2Cnitrogen_dioxide%2Cozone%2Csulphur_dioxide%2Ccarbon_monoxide%2Cus_aqi%2Cus_aqi_pm2_5%2Cus_aqi_pm10%2Cus_aqi_nitrogen_dioxide%2Cus_aqi_ozone%2Cus_aqi_sulphur_dioxide%2Cus_aqi_carbon_monoxide&forecast_days=5&past_days=2&timezone=Asia%2FKarachi&timeformat=unixtime"
+    },
+    {
+      "kind": "weather",
+      "place": {
+        "id": "lahore",
+        "lat": 31.5204,
+        "lon": 74.3587
+      },
+      "file": "open-meteo-weather-lahore.json",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=31.5204&longitude=74.3587&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m%2Cboundary_layer_height%2Cvisibility%2Cprecipitation%2Csurface_pressure&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation&forecast_days=5&past_days=2&timezone=Asia%2FKarachi&timeformat=unixtime&wind_speed_unit=kmh&temperature_unit=celsius&precipitation_unit=mm"
+    },
+    {
+      "kind": "air-quality",
+      "place": {
+        "id": "karachi",
+        "lat": 24.8607,
+        "lon": 67.0011
+      },
+      "file": "open-meteo-air-quality-karachi.json",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.8607&longitude=67.0011&hourly=pm2_5%2Cpm10%2Cnitrogen_dioxide%2Cozone%2Csulphur_dioxide%2Ccarbon_monoxide%2Cus_aqi%2Cus_aqi_pm2_5%2Cus_aqi_pm10%2Cus_aqi_nitrogen_dioxide%2Cus_aqi_ozone%2Cus_aqi_sulphur_dioxide%2Cus_aqi_carbon_monoxide&current=pm2_5%2Cpm10%2Cnitrogen_dioxide%2Cozone%2Csulphur_dioxide%2Ccarbon_monoxide%2Cus_aqi%2Cus_aqi_pm2_5%2Cus_aqi_pm10%2Cus_aqi_nitrogen_dioxide%2Cus_aqi_ozone%2Cus_aqi_sulphur_dioxide%2Cus_aqi_carbon_monoxide&forecast_days=5&past_days=2&timezone=Asia%2FKarachi&timeformat=unixtime"
+    },
+    {
+      "kind": "weather",
+      "place": {
+        "id": "karachi",
+        "lat": 24.8607,
+        "lon": 67.0011
+      },
+      "file": "open-meteo-weather-karachi.json",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=24.8607&longitude=67.0011&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m%2Cboundary_layer_height%2Cvisibility%2Cprecipitation%2Csurface_pressure&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m%2Cprecipitation&forecast_days=5&past_days=2&timezone=Asia%2FKarachi&timeformat=unixtime&wind_speed_unit=kmh&temperature_unit=celsius&precipitation_unit=mm"
+    }
+  ]
+}
