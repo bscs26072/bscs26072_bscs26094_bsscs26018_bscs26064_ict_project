@@ -1,2 +1,2 @@
-# bscs26072_bscs26094_bsscs26018_bscs26064_ict_project
+# bscs26072_bscs26094_bscs26018_bscs26064_ict_project
 
