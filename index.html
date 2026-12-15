@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Saaf Hawa: Air Quality Pakistan</title>
+    <meta
+      name="description"
+      content="Live air quality, 5-day AQI forecasts and smog risk for cities across Pakistan, with clear health advice."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>
+      /* apply the saved theme and language before the first paint so the page does not flash */
+      try {
+        var saved = JSON.parse(localStorage.getItem('sh:settings') || '{}')
+        var theme = saved.theme || 'system'
+        var dark =
+          theme === 'dark' ||
+          (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        if (dark) document.documentElement.classList.add('dark')
+        if (saved.lang === 'ur') {
+          document.documentElement.lang = 'ur'
+          document.documentElement.dir = 'rtl'
+          /*
+            urdu visitors: start downloading the urdu font now, at the same time as the
+            app code, instead of only after the app has started. english visitors never
+            get here, so they never load the font. the real file name is put in at build
+            time by vite.config.ts.
+          */
+          var font = document.createElement('link')
+          font.rel = 'preload'
+          font.as = 'font'
+          font.type = 'font/woff2'
+          font.crossOrigin = 'anonymous'
+          font.href = '__URDU_FONT_URL__'
+          document.head.appendChild(font)
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      >Saaf Hawa needs JavaScript to load live air quality data.
+      <span lang="ur" dir="rtl"
+        >صاف ہوا کو تازہ ڈیٹا لوڈ کرنے کے لیے جاوا اسکرپٹ درکار ہے۔</span
+      ></noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

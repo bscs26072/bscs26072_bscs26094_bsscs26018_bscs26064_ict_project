@@ -1,0 +1,24 @@
+# netlify settings. requests to /openaq/... are answered by the function in
+# netlify/functions/openaq.mts, which adds the secret OPENAQ_API_KEY on the server
+# and forwards them to openaq (openaq does not accept requests made by browsers
+# from other websites).
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
